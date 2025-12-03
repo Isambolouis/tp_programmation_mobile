@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "34255245826",
+    "project_id": "formulaire-2445a",
+    "storage_bucket": "formulaire-2445a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34255245826:android:f8f33628cfe1c64ff10d1b",
+        "android_client_info": {
+          "package_name": "com.example.tp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "34255245826-r51r3na3uqkpc3jdvbtjs5lmntcra910.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCggOMh8RL030yDkZjuaT8MGQJLV2XeFwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "34255245826-r51r3na3uqkpc3jdvbtjs5lmntcra910.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "34255245826-2b3f3cotbtqqf20jjqqlffk3kelnmcb4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
